@@ -1,0 +1,28 @@
+{
+	"$schema": "../node_modules/@companion-module/base/assets/manifest.schema.json",
+	"type": "connection",
+	"id": "analogway-vio",
+	"name": "analogway-vio",
+	"shortname": "VIO 4K",
+	"description": "Controls the Analog Way VIO 4K multiformat converter",
+	"version": "0.0.0",
+	"license": "MIT",
+	"repository": "git+https://github.com/bitfocus/companion-module-analogway-vio.git",
+	"bugs": "https://github.com/bitfocus/companion-module-analogway-vio/issues",
+	"maintainers": [
+		{
+			"name": "Dorian Meid",
+			"email": "meid@backstage.org"
+		}
+	],
+	"runtime": {
+		"type": "node26",
+		"api": "nodejs-ipc",
+		"apiVersion": "0.0.0",
+		"entrypoint": "../src/main.js"
+	},
+	"legacyIds": ["analogway_vio", "vio"],
+	"manufacturer": "Analog Way",
+	"products": ["VIO 4K"],
+	"keywords": ["Image processing", "Converter"]
+}
